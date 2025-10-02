@@ -1,0 +1,20 @@
+# Конфигурация датасета для Sons of the Forest
+
+# Пути к данным
+path: ./dataset  # корневая папка датасета
+train: images/train  # папка с тренировочными изображениями
+val: images/val      # папка с валидационными изображениями
+test: images/test    # папка с тестовыми изображениями
+
+# Классы
+nc: 6  # количество классов
+names: 
+  0: enemy
+  1: animal  
+  2: resource
+  3: item
+  4: building
+  5: player
+
+# Дополнительные параметры
+download: False

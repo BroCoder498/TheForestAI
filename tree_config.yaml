@@ -1,0 +1,15 @@
+# Конфигурация для детекции деревьев в Sons of the Forest
+
+# Пути к данным
+path: ./dataset
+train: images/train
+val: images/val
+test: images/test
+
+# Классы (только деревья для начала)
+nc: 1
+names: 
+  0: tree
+
+# Дополнительные параметры
+download: False

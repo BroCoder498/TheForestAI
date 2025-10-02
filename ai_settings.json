@@ -1,0 +1,11 @@
+{
+  "confidence_threshold": 0.5,
+  "cut_distance_threshold": 120,
+  "aim_sensitivity": 0.4,
+  "max_aim_distance": 80,
+  "cut_duration": 0.15,
+  "detection_smoothing": 3,
+  "auto_cut_enabled": false,
+  "show_overlay": true,
+  "target_fps": 30
+}
